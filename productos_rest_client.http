@@ -1,0 +1,42 @@
+### Crear producto
+POST http://localhost:8000/productos/
+Content-Type: application/json
+
+{
+  "nombre": "Mouse Gamer",
+  "descripcion": "Mouse RGB de alta precisión",
+  "precio": 150.0,
+  "categoria": "Periféricos"
+}
+
+### Obtener todos
+GET http://localhost:8000/productos/
+
+### Obtener uno
+GET http://localhost:8000/productos/1
+
+### Actualizar
+PUT http://localhost:8000/productos/1
+Content-Type: application/json
+
+{
+  "nombre": "Mouse Gamer Pro",
+  "descripcion": "Mouse con DPI ajustable",
+  "precio": 170.0,
+  "categoria": "Periféricos"
+}
+
+### Eliminar
+DELETE http://localhost:8000/productos/5
+
+
+### Crear producto (activa ambos observadores)
+POST http://localhost:8000/productos/
+Content-Type: application/json
+
+{
+  "nombre": "Mouse Gamer",
+  "descripcion": "Mouse RGB de alta precisión",
+  "precio": 150.0,
+  "categoria": "Periféricos"
+}

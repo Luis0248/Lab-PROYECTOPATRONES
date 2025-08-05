@@ -1,0 +1,10 @@
+2025-06-17 08:37:49,465 - INFO - [Usuario] Se envió alerta al usuario 1221 por su comentario negativo.
+2025-06-17 08:37:49,465 - INFO - [Admin] Atención: Comentario negativo registrado de 1221: '1212'
+2025-08-05 13:42:57,621 - INFO - [Promoción] Producto 'hoja' con precio especial: $200.00
+2025-08-05 13:42:57,622 - INFO - [Categoría Especial] Nuevo producto en categoría 'oficina': hoja
+2025-08-05 13:44:12,536 - INFO - [Promoción] Producto 'hoja' con precio especial: $500.00
+2025-08-05 13:44:12,536 - INFO - [Categoría Especial] Nuevo producto en categoría 'especial': hoja
+2025-08-05 13:45:35,861 - INFO - [Promoción] Producto 'Mouse Gamer' con precio especial: $150.00
+2025-08-05 13:45:35,861 - INFO - [Categoría Especial] Nuevo producto en categoría 'Periféricos': Mouse Gamer
+2025-08-05 13:49:58,065 - INFO - [Promoción] Producto 'Mouse Gamer' con precio especial: $150.00
+2025-08-05 13:49:58,065 - INFO - [Categoría Especial] Nuevo producto en categoría 'Periféricos': Mouse Gamer
